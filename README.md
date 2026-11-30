@@ -2,6 +2,8 @@
 
 # Refrio — Landing Page Oficial
 
+> Esta copia apunta a la aplicación local en `http://localhost:4200`. Antes de publicarla, cambia los enlaces de inicio de sesión y registro por la dirección de tu propia aplicación desplegada.
+
 **Monitoreo inteligente de la cadena de frío, trazabilidad IoT y gestión FEFO**
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/es/docs/Web/HTML)
