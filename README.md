@@ -2,7 +2,7 @@
 
 # Refrio — Landing Page Oficial
 
-> Esta copia apunta a la aplicación local en `http://localhost:4200`. Antes de publicarla, cambia los enlaces de inicio de sesión y registro por la dirección de tu propia aplicación desplegada.
+> Esta landing enlaza con la copia de la aplicación publicada en [GitHub Pages](https://j4ndrow.github.io/refrio-frontend/). Para iniciar sesión y usar datos reales, el frontend necesita un backend y una base de datos independientes.
 
 **Monitoreo inteligente de la cadena de frío, trazabilidad IoT y gestión FEFO**
 
